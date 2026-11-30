@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>株式会社ピクセル・フォージ | Pixel Forge Inc. コーポレートサイト</title>
+  <meta name="description" content="一打の熱量を、永遠の遊びに。古き良き手触りと最新の技術が交差するインディーゲームスタジオ「株式会社ピクセル・フォージ」の公式サイトです。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DotGothic16&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- 全ページ共通ヘッダー・グローバルメニュー -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" data-page="top" aria-label="株式会社ピクセル・フォージ トップページへ">
+        <img src="img/pxcelForgeLogo.jpg" alt="PIXEL FORGE Inc. ロゴ" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-en">PIXEL FORGE Inc.</span>
+          <span class="brand-ja">株式会社ピクセル・フォージ</span>
+        </div>
+      </a>
+
+      <nav class="global-nav" aria-label="グローバルナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#top" class="nav-link active" data-page="top"><span class="nav-en">TOP</span><span
+                class="nav-ja">トップ</span></a></li>
+          <li><a href="#company" class="nav-link" data-page="company"><span class="nav-en">COMPANY</span><span
+                class="nav-ja">会社概要</span></a></li>
+          <li><a href="#games" class="nav-link" data-page="games"><span class="nav-en">GAMES</span><span
+                class="nav-ja">開発タイトル</span></a></li>
+          <li><a href="#news" class="nav-link" data-page="news"><span class="nav-en">NEWS</span><span
+                class="nav-ja">お知らせ</span></a></li>
+          <li><a href="#recruit" class="nav-link" data-page="recruit"><span class="nav-en">RECRUIT</span><span
+                class="nav-ja">採用情報</span></a></li>
+          <li><a href="#contact" class="nav-link nav-cta" data-page="contact"><span class="nav-en">CONTACT</span><span
+                class="nav-ja">お問い合わせ</span></a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="メニューを開閉" aria-expanded="false"
+        aria-controls="mobileNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- モバイル用ドロワーメニュー -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#top" class="mobile-nav-link active" data-page="top">TOP / トップページ</a></li>
+        <li><a href="#company" class="mobile-nav-link" data-page="company">COMPANY / 会社概要</a></li>
+        <li><a href="#games" class="mobile-nav-link" data-page="games">GAMES / 開発タイトル</a></li>
+        <li><a href="#news" class="mobile-nav-link" data-page="news">NEWS / お知らせ</a></li>
+        <li><a href="#recruit" class="mobile-nav-link" data-page="recruit">RECRUIT / 採用情報</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-page="contact">CONTACT / お問い合わせ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- ==================== 1. TOP PAGE ==================== -->
+    <section id="page-top" class="page-view active" aria-labelledby="hero-heading">
+      <!-- ヒーローセクション -->
+      <div class="hero-section">
+        <canvas id="forgeSparkCanvas" aria-hidden="true"></canvas>
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-badge"><span class="pixel-dot"></span>INDIE GAME STUDIO — AKIHABARA, TOKYO</p>
+            <h1 id="hero-heading" class="hero-title">一打の熱量を、<br><span class="text-gradient">永遠の遊びに。</span></h1>
+            <p class="hero-en-sub">Crafting Timeless Worlds, Pixel by Pixel.</p>
+            <p class="hero-desc">
+              職人が鉄を鍛え上げるように、私たちは一つひとつのドットとプログラムに魂を込める。<br>
+              古き良き手触りと最新の技術が交差する、インディーゲームスタジオ「ピクセル・フォージ」。
+            </p>
+            <div class="hero-actions">
+              <a href="#games" class="btn btn-primary" data-page="games">開発タイトルを見る →</a>
+              <a href="#company" class="btn btn-outline" data-page="company">私たちについて</a>
+            </div>
+          </div>
+          <div class="hero-visual-card">
+            <div class="pixel-frame">
+              <img src="img/pxcelForgeLogo.jpg" alt="PIXEL FORGE Inc. キービジュアル" class="hero-key-img">
+              <div class="pixel-frame-caption">
+                <span class="status-pill">EST. 2019</span>
+                <span>1ピクセルに、魂を鍛え込む。</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOP: NEWSセクション -->
+      <section class="section section-dark" aria-labelledby="top-news-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="section-label">LATEST UPDATES</p>
+              <h2 id="top-news-heading" class="section-title">NEWS <span class="section-title-ja">/ 最新情報</span></h2>
+            </div>
+            <a href="#news" class="btn btn-sm btn-outline" data-page="news">お知らせ一覧へ →</a>
+          </div>
+
+          <ul class="news-list">
+            <li class="news-item">
+              <time class="news-date" datetime="2026-11-10">2026.11.10</time>
+              <span class="news-tag tag-title">TITLE</span>
+              <a href="#news" class="news-link" data-page="news">『CODE: NEON BLADE』ティザートレーラーおよび開発ビルド画面を公開しました。</a>
+            </li>
+            <li class="news-item">
+              <time class="news-date" datetime="2026-10-01">2026.10.01</time>
+              <span class="news-tag tag-recruit">RECRUIT</span>
+              <a href="#recruit" class="news-link" data-page="recruit">2027年新卒・中途クリエイター採用のエントリー受付を開始しました。</a>
+            </li>
+            <li class="news-item">
+              <time class="news-date" datetime="2026-08-24">2026.08.24</time>
+              <span class="news-tag tag-press">PRESS</span>
+              <a href="#news" class="news-link" data-page="news">『星屑のアルケミスト 〜忘れられた工房〜』が累計ダウンロード数50万本を突破しました。</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- TOP: FEATURED TITLES ピックアップ -->
+      <section class="section" aria-labelledby="top-games-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="section-label">FEATURED WORKS</p>
+              <h2 id="top-games-heading" class="section-title">GAMES <span class="section-title-ja">/ 注目タイトル</span></h2>
+            </div>
+            <a href="#games" class="btn btn-sm btn-outline" data-page="games">全5タイトルを見る →</a>
+          </div>
+
+          <div class="cards-grid-3">
+            <article class="game-card" data-game-id="chrono">
+              <div class="game-thumb-wrap">
+                <img src="img/chronoBreakerTitle.jpg" alt="クロノ・ブレイカー タイトル画面" class="game-thumb">
+                <span class="game-badge badge-own">自社オリジナル</span>
+              </div>
+              <div class="game-card-body">
+                <p class="game-genre">2Dタイムコントロール・アクション</p>
+                <h3 class="game-card-title">クロノ・ブレイカー</h3>
+                <p class="game-card-copy">時を砕き、運命を書き換えろ。全世界累計販売本数15万本突破の代表作。</p>
+                <div class="platform-tags">
+                  <span>Steam</span><span>Switch</span><span>PS5</span>
+                </div>
+                <button type="button" class="btn btn-sm btn-primary btn-block open-game-modal"
+                  data-game-id="chrono">詳細を見る</button>
+              </div>
+            </article>
+
+            <article class="game-card" data-game-id="alchemist">
+              <div class="game-thumb-wrap">
+                <img src="img/hoshikuzuArchemiTitle.jpg" alt="星屑のアルケミスト 〜忘れられた工房〜 タイトル画面" class="game-thumb">
+                <span class="game-badge badge-award">ベストアート賞受賞</span>
+              </div>
+              <div class="game-card-body">
+                <p class="game-genre">スローライフ・錬金術RPG</p>
+                <h3 class="game-card-title">星屑のアルケミスト 〜忘れられた工房〜</h3>
+                <p class="game-card-copy">素材を集め、調合し、小さな町に灯りをともす。累計50万DL突破作品。</p>
+                <div class="platform-tags">
+                  <span>Steam</span><span>Switch</span>
+                </div>
+                <button type="button" class="btn btn-sm btn-primary btn-block open-game-modal"
+                  data-game-id="alchemist">詳細を見る</button>
+              </div>
+            </article>
+
+            <article class="game-card" data-game-id="neon">
+              <div class="game-thumb-wrap">
+                <img src="img/codeNeonTitle.jpg" alt="CODE: NEON BLADE タイトル画面" class="game-thumb">
+                <span class="game-badge badge-dev">体験版配信中</span>
+              </div>
+              <div class="game-card-body">
+                <p class="game-genre">サイバーパンク・ローグライトアクション</p>
+                <h3 class="game-card-title">CODE: NEON BLADE</h3>
+                <p class="game-card-copy">電脳都市の闇を斬り裂く、2027年春発売予定のハイテンポ・ローグライト。</p>
+                <div class="platform-tags">
+                  <span>Steam</span><span>PS5</span><span>Xbox Series X|S</span>
+                </div>
+                <button type="button" class="btn btn-sm btn-primary btn-block open-game-modal"
+                  data-game-id="neon">詳細を見る</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOP: REPRESENTATIVE MESSAGE（代表メッセージ） -->
+      <section class="section section-dark" aria-labelledby="top-msg-heading">
+        <div class="container">
+          <div class="message-box">
+            <div class="message-photo-col">
+              <div class="ceo-photo-frame">
+                <img src="img/CEOprof.jpg" alt="株式会社ピクセル・フォージ 代表取締役 鍛冶屋 創" class="ceo-photo">
+              </div>
+              <p class="ceo-caption">代表取締役 鍛冶屋 創</p>
+            </div>
+            <div class="message-text-col">
+              <p class="section-label">REPRESENTATIVE MESSAGE</p>
+              <h2 id="top-msg-heading" class="message-heading">本当に面白いものは、<br>細部への執念から生まれる。</h2>
+              <blockquote class="message-quote">
+                「1ピクセルの打ち込み、1フレームの挙動に妥協しないこと。それが私たちのものづくりの原点です。技術がどれだけ進化しても、人の心を動かすのは作り手の純粋な『これを作りたい』という衝動だと信じています。世界のどこかで誰かの人生の一本になるゲームを、この工房から生み出し続けます。」
+              </blockquote>
+              <p class="message-sign">株式会社ピクセル・フォージ 代表取締役 <strong>鍛冶屋 創</strong></p>
+              <div class="message-more">
+                <a href="#company" class="btn btn-outline" data-page="company">会社概要・代表メッセージ全文へ →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOP: RECRUIT & CONTACT バナー -->
+      <section class="section" aria-labelledby="top-cta-heading">
+        <div class="container">
+          <div class="cta-banner">
+            <img src="img/recruitHeader.jpg" alt="ピクセル表現の新たな価値を、共に。" class="cta-banner-img">
+            <div class="cta-banner-overlay">
+              <div class="cta-banner-content">
+                <p class="section-label">JOIN OUR FORGE</p>
+                <h2 id="top-cta-heading" class="cta-banner-title">好きを、職業で終わらせない。</h2>
+                <p class="cta-banner-text">2027年新卒・中途クリエイター募集中。開発協業や取材のご相談も随時受け付けております。</p>
+                <div class="cta-banner-btns">
+                  <a href="#recruit" class="btn btn-primary" data-page="recruit">採用情報を見る</a>
+                  <a href="#contact" class="btn btn-outline" data-page="contact">お問い合わせフォームへ</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 2. COMPANY PAGE ==================== -->
+    <section id="page-company" class="page-view" aria-labelledby="company-page-heading">
+      <div class="page-hero">
+        <div class="container">
+          <p class="page-hero-en">COMPANY</p>
+          <h1 id="company-page-heading" class="page-hero-title">1ピクセルに、魂を鍛え込む。</h1>
+          <p class="page-hero-sub">Forge Your Imagination into Reality.</p>
+          <p class="page-hero-lead">
+            私たち株式会社ピクセル・フォージは、ドット絵（ピクセルアート）の表現力と最新のゲームエンジン技術を融合させ、世界中のプレイヤーの心を揺さぶるゲームを創り出すクリエイティブスタジオです。<br>
+            まるで鍛冶屋（Forge）が鉄を打ち、名刀を鍛え上げるように。小さな1ドットの積み重ねと妥協なきトライ＆エラーによって、時代を超えて愛される「遊び」を世に送り出します。
+          </p>
+        </div>
+      </div>
+
+      <!-- ミッション＆バリュー -->
+      <section class="section" aria-labelledby="mv-heading">
+        <div class="container">
+          <div class="mission-card">
+            <p class="section-label">MISSION</p>
+            <h2 id="mv-heading" class="mission-text">「懐かしくて新しい」体験で、世界の遊び心をアップデートする。</h2>
+          </div>
+
+          <h3 class="subsection-title">VALUE / 行動指針</h3>
+          <div class="cards-grid-3">
+            <div class="value-card">
+              <span class="value-num">VALUE 01</span>
+              <h4 class="value-title">Play First<br><span>（まず、自分たちが楽しむ）</span></h4>
+              <p>作り手がワクワクしないゲームは、プレイヤーも楽しめない。開発現場の熱量を何よりも大切にします。</p>
+            </div>
+            <div class="value-card">
+              <span class="value-num">VALUE 02</span>
+              <h4 class="value-title">Craftsmanship<br><span>（1ドットの美学にこだわる）</span></h4>
+              <p>キャラクターの瞬きひとつ、効果音の残響ひとつまで、職人としての誇りを持って細部を磨き上げます。</p>
+            </div>
+            <div class="value-card">
+              <span class="value-num">VALUE 03</span>
+              <h4 class="value-title">Fail Fast, Forge Better<br><span>（失敗を恐れず、何度でも打ち直す）</span></h4>
+              <p>プロトタイプを素早く作り、壊し、より良いものへと鍛え直すスピード感と挑戦を歓迎します。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 会社概要ページの代表メッセージ全文 -->
+      <section class="section section-dark" aria-labelledby="company-msg-heading">
+        <div class="container">
+          <div class="message-box">
+            <div class="message-photo-col">
+              <div class="ceo-photo-frame">
+                <img src="img/CEOprof.jpg" alt="代表取締役 CEO 鍛冶屋 創" class="ceo-photo">
+              </div>
+              <p class="ceo-caption">代表取締役 CEO 鍛冶屋 創（かじや はじめ）</p>
+            </div>
+            <div class="message-text-col">
+              <p class="section-label">TOP MESSAGE</p>
+              <h2 id="company-msg-heading" class="message-heading">画面の向こう側の<br>「一生モノの記憶」を作るために。</h2>
+              <div class="message-body-paragraphs">
+                <p>
+                  私が初めてコントローラーを握り、ドット絵のキャラクターが画面の中で生き生きと動き出した瞬間の感動は、今でも鮮明に覚えています。技術が進化し、実写と見紛うほどの映像表現が可能になった現代だからこそ、プレイヤーの想像力を掻き立てる「ピクセルアート」や「手触りの良い2Dアクション」には、唯一無二の魅力があると信じています。
+                </p>
+                <p>
+                  株式会社ピクセル・フォージは、大手ゲーム会社での開発経験を積んだクリエイターたちが「本当に自分たちが遊びたいゲームを、最高のチームで作りたい」という想いから設立したスタジオです。現在は自社オリジナルタイトルの開発と、国内外のパブリッシャー様からの受託開発を両輪として挑戦を続けています。
+                </p>
+                <p>クリエイターの個性が尊重され、職種の垣根を超えてアイデアを出し合えるこの場所から、次世代のインディーゲーム史に残る作品を共に生み出していきましょう。</p>
+              </div>
+              <p class="message-sign">代表取締役 CEO <strong>鍛冶屋 創（かじや はじめ）</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 会社概要テーブル＆沿革 -->
+      <section class="section" aria-labelledby="profile-heading">
+        <div class="container">
+          <h2 id="profile-heading" class="subsection-title">CORPORATE PROFILE / 会社概要</h2>
+          <div class="table-wrap">
+            <table class="info-table">
+              <tbody>
+                <tr>
+                  <th>社名</th>
+                  <td>株式会社ピクセル・フォージ（Pixel Forge Inc.）</td>
+                </tr>
+                <tr>
+                  <th>設立</th>
+                  <td>2019年4月1日</td>
+                </tr>
+                <tr>
+                  <th>代表取締役</th>
+                  <td>鍛冶屋 創（Hajime Kajiya）</td>
+                </tr>
+                <tr>
+                  <th>資本金</th>
+                  <td>3,000万円</td>
+                </tr>
+                <tr>
+                  <th>従業員数</th>
+                  <td>42名（2026年11月現在／平均年齢 28.5歳）</td>
+                </tr>
+                <tr>
+                  <th>所在地</th>
+                  <td>〒101-0021 東京都千代田区外神田 4-14-1 秋葉原UDXビル 12F</td>
+                </tr>
+                <tr>
+                  <th>アクセス</th>
+                  <td>JR「秋葉原駅」電気街口より徒歩3分／東京メトロ銀座線「末広町駅」より徒歩4分</td>
+                </tr>
+                <tr>
+                  <th>事業内容</th>
+                  <td>
+                    <ul class="bullet-list">
+                      <li>コンシューマー／PC向けオリジナルゲームの企画・開発・販売</li>
+                      <li>ゲームソフトの受託開発（2Dアクション、RPG、ドット絵制作）</li>
+                      <li>ゲーム開発技術に関するR&amp;D（研究開発）およびツール開発</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <th>主要開発環境</th>
+                  <td>Unity / Unreal Engine / Godot / Aseprite / Spine / GitHub / Slack</td>
+                </tr>
+                <tr>
+                  <th>主要取引先</th>
+                  <td>株式会社〇〇エンターテインメント、〇〇ゲームス株式会社、国内外インディーゲームパブリッシャー各社</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 class="subsection-title mt-xl">HISTORY / 沿革</h2>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <span class="timeline-date">2019年 4月</span>
+              <p class="timeline-text">東京都渋谷区にて株式会社ピクセル・フォージを設立（創業メンバー5名）</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2020年 8月</span>
+              <p class="timeline-text">受託開発事業を本格始動。大手パブリッシャーの2Dドット絵制作・移植案件を担当</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2021年 11月</span>
+              <p class="timeline-text">自社開発タイトル第1弾『クロノ・ブレイカー』をSteamにてリリース、累計10万本を突破</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2023年 5月</span>
+              <p class="timeline-text">事業拡大に伴い、現在の秋葉原オフィスへ移転。モーションキャプチャ・サウンド収録ブースを新設</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2024年 9月</span>
+              <p class="timeline-text">東京ゲームショウ（TGS）インディーゲームコーナーへ初出展</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2026年 2月</span>
+              <p class="timeline-text">自社タイトル第2弾が「インディーゲームアワード」にてベストアート賞を受賞</p>
+            </li>
+          </ol>
+
+          <!-- スタジオアクセスマップ（インタラクティブSVGマップ） -->
+          <div class="access-card mt-xl">
+            <div class="access-info">
+              <p class="section-label">STUDIO ACCESS</p>
+              <h3>秋葉原オフィスへのアクセス</h3>
+              <p>〒101-0021 東京都千代田区外神田 4-14-1 秋葉原UDXビル 12F</p>
+              <ul class="bullet-list">
+                <li>JR山手線・京浜東北線・総武線「秋葉原駅」電気街口より徒歩3分</li>
+                <li>東京メトロ銀座線「末広町駅」1・3番出口より徒歩4分</li>
+              </ul>
+            </div>
+            <div class="access-map-box">
+              <svg viewBox="0 0 420 220" class="access-svg" role="img" aria-label="秋葉原UDXビル 周辺アクセスマップ">
+                <rect width="420" height="220" fill="#0d131f" />
+                <!-- 線路・大通り -->
+                <line x1="290" y1="0" x2="290" y2="220" stroke="#475569" stroke-width="10" stroke-dasharray="10 6" />
+                <line x1="160" y1="0" x2="160" y2="220" stroke="#1e293b" stroke-width="16" />
+                <line x1="0" y1="145" x2="420" y2="145" stroke="#1e293b" stroke-width="14" />
+                <text x="148" y="30" fill="#64748b" font-size="10" transform="rotate(-90 148 30)">中央通り</text>
+                <!-- 末広町駅 -->
+                <rect x="115" y="25" width="70" height="26" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+                <text x="150" y="42" fill="#e2e8f0" font-size="11" text-anchor="middle">末広町駅</text>
+                <!-- 秋葉原駅 -->
+                <rect x="255" y="155" width="84" height="30" rx="4" fill="#1e293b" stroke="#38bdf8"
+                  stroke-width="1.5" />
+                <text x="297" y="174" fill="#e2e8f0" font-size="11" text-anchor="middle">JR 秋葉原駅</text>
+                <!-- 徒歩ルート -->
+                <polyline points="275,155 225,115 225,102" fill="none" stroke="#ff6b1a" stroke-width="2.5"
+                  stroke-dasharray="4 3" />
+                <!-- ピクセル・フォージ（秋葉原UDX） -->
+                <rect x="180" y="64" width="95" height="40" rx="6" fill="#ff6b1a" />
+                <text x="227" y="82" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">PIXEL
+                  FORGE</text>
+                <text x="227" y="96" fill="#fff7ed" font-size="9" text-anchor="middle">秋葉原UDX 12F</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 3. GAMES PAGE ==================== -->
+    <section id="page-games" class="page-view" aria-labelledby="games-page-heading">
+      <div class="page-hero">
+        <div class="container">
+          <p class="page-hero-en">WORKS / GAMES</p>
+          <h1 id="games-page-heading" class="page-hero-title">1ドットに魂を込めた、私たちの代表作。</h1>
+          <p class="page-hero-lead">
+            オリジナルIPの企画・開発から、国内外のパブリッシャー様との共同開発プロジェクトまで。<br>
+            ピクセルアートの表現力と手触りの良さにこだわり抜いたタイトルをご紹介します。
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <!-- カテゴリーフィルター -->
+          <div class="filter-bar" role="tablist" aria-label="開発タイトル絞り込み">
+            <button type="button" class="filter-btn active" data-filter="all">すべて表示 (5)</button>
+            <button type="button" class="filter-btn" data-filter="original">自社オリジナル開発 (3)</button>
+            <button type="button" class="filter-btn" data-filter="contract">受託・共同開発 (2)</button>
+          </div>
+
+          <div class="games-showcase-list" id="gamesList">
+            <!-- タイトル1 -->
+            <article class="game-detail-card" data-category="original">
+              <div class="game-detail-media">
+                <img src="img/chronoBreakerTitle.jpg" alt="クロノ・ブレイカー タイトル画面" class="game-main-img">
+                <div class="game-sub-media">
+                  <img src="img/ChronoBreakerSC.jpg" alt="クロノ・ブレイカー バトル画面スクリーンショット" class="game-sc-img">
+                  <span class="sc-caption">▲ インゲーム開発ビルド画面（クロノ・パリィ発動シーン）</span>
+                </div>
+              </div>
+              <div class="game-detail-info">
+                <div class="game-meta-top">
+                  <span class="game-badge badge-own">自社オリジナル（代表作）</span>
+                  <span class="game-release">発売日：2021年11月18日</span>
+                </div>
+                <h2 class="game-detail-title">クロノ・ブレイカー（CHRONO BREAKER）</h2>
+                <p class="game-detail-catch">「時を砕き、運命を書き換えろ。ハイスピード時間操作2Dアクション。」</p>
+                <p class="game-detail-desc">
+                  時間が停止した廃墟都市を舞台に、記憶を失った少女「アリア」が時を操る大剣を振るって戦う横スクロールアクションゲーム。敵の攻撃をスローモーションで見切る「クロノ・パリィ」や、数秒前の自分の動きを分身として再現する独自のバトルシステムが国内外で高い評価を獲得。全世界累計販売本数15万本突破。
+                </p>
+                <dl class="spec-grid">
+                  <div>
+                    <dt>ジャンル</dt>
+                    <dd>2Dタイムコントロール・アクション</dd>
+                  </div>
+                  <div>
+                    <dt>対応機種</dt>
+                    <dd>Steam / Nintendo Switch / PlayStation 5</dd>
+                  </div>
+                  <div>
+                    <dt>プレイ人数</dt>
+                    <dd>1人</dd>
+                  </div>
+                  <div>
+                    <dt>レーティング</dt>
+                    <dd>CERO B（12才以上対象）</dd>
+                  </div>
+                  <div>
+                    <dt>価格</dt>
+                    <dd>2,480円（税込）</dd>
+                  </div>
+                  <div>
+                    <dt>開発担当</dt>
+                    <dd>企画・開発・パブリッシング（自社オリジナル）</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+
+            <!-- タイトル2 -->
+            <article class="game-detail-card" data-category="original">
+              <div class="game-detail-media">
+                <img src="img/hoshikuzuArchemiTitle.jpg" alt="星屑のアルケミスト 〜忘れられた工房〜 タイトル画面" class="game-main-img">
+                <div class="game-sub-media">
+                  <img src="img/hoshikuzuArchemistSC.jpg" alt="星屑のアルケミスト 〜忘れられた工房〜 ゲーム画面スクリーンショット" class="game-sc-img">
+                  <span class="sc-caption">▲ インゲーム開発ビルド画面（素材を調合するシーン）</span>
+                </div>
+              </div>
+              <div class="game-detail-info">
+                <div class="game-meta-top">
+                  <span class="game-badge badge-award">自社オリジナル（最新作・受賞作）</span>
+                  <span class="game-release">発売日：2025年9月25日</span>
+                </div>
+                <h2 class="game-detail-title">星屑のアルケミスト 〜忘れられた工房〜</h2>
+                <p class="game-detail-catch">「素材を集め、調合し、小さな町に灯りをともす。」</p>
+                <p class="game-detail-desc">
+                  辺境の港町に佇む古い錬金術工房を受け継いだ見習い錬金術師となり、アイテムの調合や依頼の達成を通じて町を復興させていくRPG。朝・昼・夕・夜で刻々と変化する美しいライティングと、キャラクターたちの細やかなドット絵アニメーションが特徴。「インディーゲームアワード
+                  2026」ベストアート賞受賞作品。
+                </p>
+                <dl class="spec-grid">
+                  <div>
+                    <dt>ジャンル</dt>
+                    <dd>スローライフ・錬金術RPG</dd>
+                  </div>
+                  <div>
+                    <dt>対応機種</dt>
+                    <dd>Steam / Nintendo Switch</dd>
+                  </div>
+                  <div>
+                    <dt>プレイ人数</dt>
+                    <dd>1人</dd>
+                  </div>
+                  <div>
+                    <dt>レーティング</dt>
+                    <dd>CERO A（全年齢対象）</dd>
+                  </div>
+                  <div>
+                    <dt>価格</dt>
+                    <dd>3,200円（税込）</dd>
+                  </div>
+                  <div>
+                    <dt>開発担当</dt>
+                    <dd>企画・開発・パブリッシング（自社オリジナル）</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+
+            <!-- タイトル3 -->
+            <article class="game-detail-card" data-category="original">
+              <div class="game-detail-media">
+                <img src="img/codeNeonTitle.jpg" alt="CODE: NEON BLADE（コード：ネオンブレード） タイトル画面" class="game-main-img">
+                <div class="game-sub-media">
+                  <img src="img/codeNeonSC.jpg" alt="CODE: NEON BLADE（コード：ネオンブレード） バトル画面スクリーンショット" class="game-sc-img">
+                  <span class="sc-caption">▲ インゲーム開発ビルド画面（ブレードを使った戦闘シーン）</span>
+                </div>
+              </div>
+              <div class="game-detail-info">
+                <div class="game-meta-top">
+                  <span class="game-badge badge-dev">自社オリジナル（開発中・新作）</span>
+                  <span class="game-release">発売日：2027年春 発売予定</span>
+                </div>
+                <h2 class="game-detail-title">CODE: NEON BLADE（コード：ネオンブレード）</h2>
+                <p class="game-detail-catch">「電脳都市の闇を斬り裂く、サイバーパンク・ローグライト。」</p>
+                <p class="game-detail-desc">
+                  巨大企業が支配する2099年のネオ・トーキョーを舞台に、義体化した賞金稼ぎが挑むハイテンポ・ローグライトアクション。プレイするたびに構造が変化する高層ビル群を駆け抜け、100種類以上のサイバーウェアを組み合わせて自分だけの戦闘スタイルを構築可能。現在、体験版をSteamにて配信中。
+                </p>
+                <dl class="spec-grid">
+                  <div>
+                    <dt>ジャンル</dt>
+                    <dd>サイバーパンク・ローグライトアクション</dd>
+                  </div>
+                  <div>
+                    <dt>対応機種</dt>
+                    <dd>Steam / PlayStation 5 / Xbox Series X|S</dd>
+                  </div>
+                  <div>
+                    <dt>プレイ人数</dt>
+                    <dd>1人</dd>
+                  </div>
+                  <div>
+                    <dt>レーティング</dt>
+                    <dd>審査予定</dd>
+                  </div>
+                  <div>
+                    <dt>価格</dt>
+                    <dd>未定</dd>
+                  </div>
+                  <div>
+                    <dt>開発担当</dt>
+                    <dd>企画・開発・パブリッシング（自社オリジナル）</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+
+            <!-- タイトル4 -->
+            <article class="game-detail-card" data-category="contract">
+              <div class="game-detail-media">
+                <img src="img/bladeFrontierTitle.jpg" alt="ブレイブ・フロンティア・クロニクル（仮） タイトル画面" class="game-main-img">
+                <div class="game-sub-media">
+                  <img src="img/bladeFrontierSC.jpg" alt="ブレイブ・フロンティア・クロニクル（仮） バトル画面スクリーンショット" class="game-sc-img">
+                  <span class="sc-caption">▲ インゲーム開発ビルド画面（ターン制戦闘シーン）</span>
+                </div>
+              </div>
+              <div class="game-detail-info">
+                <div class="game-meta-top">
+                  <span class="game-badge badge-contract">受託開発・共同開発実績</span>
+                  <span class="game-release">発売日：2024年6月12日</span>
+                </div>
+                <h2 class="game-detail-title">ブレイブ・フロンティア・クロニクル（仮）</h2>
+                <p class="game-detail-catch">「王道ファンタジーが、最新のドット絵表現で蘇る。」</p>
+                <p class="game-detail-desc">
+                  高低差のあるクォータービューの戦場で部隊を指揮する本格タクティカルRPG。当社はバトルパートのゲームデザイン、全キャラクター（80体以上）のドット絵アニメーション制作、およびエフェクト実装を担当。
+                </p>
+                <dl class="spec-grid">
+                  <div>
+                    <dt>ジャンル</dt>
+                    <dd>タクティカルシミュレーションRPG</dd>
+                  </div>
+                  <div>
+                    <dt>対応機種</dt>
+                    <dd>Nintendo Switch / PS5 / PS4 / Steam</dd>
+                  </div>
+                  <div>
+                    <dt>プレイ人数</dt>
+                    <dd>1人</dd>
+                  </div>
+                  <div>
+                    <dt>発売元</dt>
+                    <dd>株式会社〇〇エンターテインメント</dd>
+                  </div>
+                  <div>
+                    <dt>開発担当</dt>
+                    <dd>受託開発（バトルシステム設計・ドット絵グラフィック制作）</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+
+            <!-- タイトル5 -->
+            <article class="game-detail-card" data-category="contract">
+              <div class="game-detail-media">
+                <img src="img/madoshoTitle.jpg" alt="魔導書と秘密の図書館 タイトル画面" class="game-main-img">
+                <div class="game-sub-media">
+                  <img src="img/madoshoSC.jpg" alt="魔導書と秘密の図書館 ゲーム画面スクリーンショット" class="game-sc-img">
+                  <span class="sc-caption">▲ インゲーム開発ビルド画面（図書館での謎解きシーン）</span>
+                </div>
+              </div>
+              <div class="game-detail-info">
+                <div class="game-meta-top">
+                  <span class="game-badge badge-contract">受託開発・移植実績</span>
+                  <span class="game-release">発売日：2023年3月10日</span>
+                </div>
+                <h2 class="game-detail-title">魔導書と秘密の図書館</h2>
+                <p class="game-detail-catch">「ページをめくるたび、不思議な世界が広がる謎解きアドベンチャー。」</p>
+                <p class="game-detail-desc">
+                  巨大な図書館に迷い込んだ少年が、本の世界に入り込んで謎を解くアドベンチャーゲーム。当社はPC版のコンシューマー・スマートフォン向け最適化移植、UIデザインの刷新、および追加シナリオのドット絵背景制作を担当。
+                </p>
+                <dl class="spec-grid">
+                  <div>
+                    <dt>ジャンル</dt>
+                    <dd>2D探索謎解きアドベンチャー</dd>
+                  </div>
+                  <div>
+                    <dt>対応機種</dt>
+                    <dd>Steam / iOS / Android</dd>
+                  </div>
+                  <div>
+                    <dt>プレイ人数</dt>
+                    <dd>1人</dd>
+                  </div>
+                  <div>
+                    <dt>発売元</dt>
+                    <dd>〇〇ゲームス株式会社</dd>
+                  </div>
+                  <div>
+                    <dt>開発担当</dt>
+                    <dd>受託開発（マルチプラットフォーム移植・UI/背景制作）</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 4. NEWS PAGE ==================== -->
+    <section id="page-news" class="page-view" aria-labelledby="news-page-heading">
+      <div class="page-hero">
+        <div class="container">
+          <p class="page-hero-en">NEWS</p>
+          <h1 id="news-page-heading" class="page-hero-title">お知らせ・プレスリリース</h1>
+          <p class="page-hero-lead">株式会社ピクセル・フォージの最新タイトル情報、採用情報、イベント出展情報をお届けします。</p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="news-article-list">
+            <article class="news-article-card">
+              <div class="news-article-meta">
+                <time datetime="2026-11-10">2026.11.10</time>
+                <span class="news-tag tag-title">TITLE</span>
+              </div>
+              <h2>『CODE: NEON BLADE』ティザートレーラーおよび開発ビルド画面を公開しました。</h2>
+              <p>2027年春発売予定の新作サイバーパンク・ローグライトアクション『CODE: NEON
+                BLADE（コード：ネオンブレード）』について、最新のティザートレーラーおよびインゲーム開発ビルド画面を公開いたしました。現在Steamにて体験版も配信中です。</p>
+            </article>
+
+            <article class="news-article-card">
+              <div class="news-article-meta">
+                <time datetime="2026-10-01">2026.10.01</time>
+                <span class="news-tag tag-recruit">RECRUIT</span>
+              </div>
+              <h2>2027年新卒・中途クリエイター採用のエントリー受付を開始しました。</h2>
+              <p>ゲームプログラマー（クライアントサイド）、2Dデザイナー（ピクセルアーティスト／ドット絵師）、ゲームプランナー（ゲームデザイナー）の3職種にて募集を開始いたしました。詳細は採用情報ページをご覧ください。
+              </p>
+            </article>
+
+            <article class="news-article-card">
+              <div class="news-article-meta">
+                <time datetime="2026-08-24">2026.08.24</time>
+                <span class="news-tag tag-press">PRESS</span>
+              </div>
+              <h2>『星屑のアルケミスト 〜忘れられた工房〜』が累計ダウンロード数50万本を突破しました。</h2>
+              <p>「インディーゲームアワード 2026」ベストアート賞受賞作品『星屑のアルケミスト 〜忘れられた工房〜』（Steam / Nintendo
+                Switch）が、全世界累計ダウンロード数50万本を突破いたしました。プレイしてくださった皆様に心より御礼申し上げます。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 5. RECRUIT PAGE ==================== -->
+    <section id="page-recruit" class="page-view" aria-labelledby="recruit-page-heading">
+      <div class="recruit-banner-hero">
+        <img src="img/recruitHeader.jpg" alt="ピクセル表現の新たな価値を、共に。" class="recruit-banner-img">
+        <div class="recruit-banner-caption">
+          <div class="container">
+            <p class="page-hero-en">RECRUIT</p>
+            <h1 id="recruit-page-heading" class="page-hero-title">好きを、職業で終わらせない。</h1>
+            <p class="page-hero-sub">まだ誰も見たことがない「遊び」を、ここから共に創ろう。</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <p class="lead-paragraph">
+            株式会社ピクセル・フォージが求めているのは、単なる「作業者」ではありません。<br>
+            「どうすればプレイヤーがもっとワクワクするか？」「この1ドットを動かしたら、もっと気持ちよくなるのではないか？」と、自分の頭で考え、手を動かし続けられるクリエイターです。<br>
+            職種や年齢の壁を越えて意見をぶつけ合い、最高のゲームを世に送り出す仲間を募集しています。
+          </p>
+
+          <!-- 求める人物像 -->
+          <h2 class="subsection-title mt-xl">IDEAL CANDIDATE / 求める人物像</h2>
+          <div class="persona-grid">
+            <div class="persona-item">ゲームが心から好きで、日常的に幅広いジャンルの作品をプレイしている方</div>
+            <div class="persona-item">自分の専門領域に誇りを持ちつつ、他職種のメンバーと積極的にコミュニケーションが取れる方</div>
+            <div class="persona-item">完成度へのこだわりを持ち、最後まで粘り強くクオリティアップに取り組める方</div>
+            <div class="persona-item">新しい技術やツールへの好奇心が強く、自ら学んで取り入れる姿勢がある方</div>
+          </div>
+
+          <!-- 募集職種（タブ切替） -->
+          <h2 class="subsection-title mt-xl">OPEN POSITIONS / 募集職種（新卒・第二新卒・中途）</h2>
+          <div class="job-tabs" role="tablist">
+            <button type="button" class="job-tab-btn active" data-job="programmer">ゲームプログラマー</button>
+            <button type="button" class="job-tab-btn" data-job="designer">2Dデザイナー（ドット絵師）</button>
+            <button type="button" class="job-tab-btn" data-job="planner">ゲームプランナー</button>
+          </div>
+
+          <div class="job-panel active" id="job-programmer">
+            <h3>■ 職種1：ゲームプログラマー（クライアントサイド）</h3>
+            <dl class="job-dl">
+              <dt>仕事内容</dt>
+              <dd>UnityまたはUnreal
+                Engineを使用した、コンシューマー・PC向けゲームのインゲーム実装（キャラクター制御、バトルシステム、AI、UI実装、エフェクト制御など）を担当していただきます。企画段階からプロトタイプ制作に参加し、「手触りの良さ」を追求する重要なポジションです。
+              </dd>
+              <dt>応募資格（必須）</dt>
+              <dd>
+                <ul class="bullet-list">
+                  <li>C# または C++ を用いたゲーム制作経験（個人制作・学校でのチーム制作含む）</li>
+                  <li>Unity または Unreal Engine の基礎的な操作スキル</li>
+                </ul>
+              </dd>
+              <dt>歓迎スキル</dt>
+              <dd>
+                <ul class="bullet-list">
+                  <li>2Dアクションゲームの物理演算や当たり判定の実装経験</li>
+                  <li>シェーダー（HLSL / Shader Graph）を用いた視覚表現の知識</li>
+                  <li>GitHubを用いたチーム開発の経験</li>
+                </ul>
+              </dd>
+            </dl>
+          </div>
+
+          <div class="job-panel" id="job-designer">
+            <h3>■ 職種2：2Dデザイナー（ピクセルアーティスト／ドット絵師）</h3>
+            <dl class="job-dl">
+              <dt>仕事内容</dt>
+              <dd>
+                ゲーム内に登場するキャラクターの立ち絵・ドット絵アニメーション、背景マップチップ、UIアイコン、バトルエフェクトなどの制作全般をお任せします。世界の空気感やキャラクターの感情を、限られたピクセル数の中で豊かに表現する仕事です。
+              </dd>
+              <dt>応募資格（必須）</dt>
+              <dd>
+                <ul class="bullet-list">
+                  <li>Aseprite、Photoshop、CLIP STUDIO PAINT等を使用した2Dグラフィック制作経験</li>
+                  <li>ポートフォリオの提出（ドット絵作品、またはデッサン力・色彩感覚がわかるイラスト作品）</li>
+                </ul>
+              </dd>
+              <dt>歓迎スキル</dt>
+              <dd>
+                <ul class="bullet-list">
+                  <li>ドット絵の歩行・攻撃などのアニメーション制作経験</li>
+                  <li>Spine等を用いた2Dボーンアニメーションの制作経験</li>
+                  <li>Unityへの素材組み込み経験</li>
+                </ul>
+              </dd>
+            </dl>
+          </div>
+
+          <div class="job-panel" id="job-planner">
+            <h3>■ 職種3：ゲームプランナー（ゲームデザイナー）</h3>
+            <dl class="job-dl">
+              <dt>仕事内容</dt>
+              <dd>新規オリジナルタイトルおよび受託タイトルの企画立案、仕様書作成、レベルデザイン（ステージ設計）、バトルバランス調整、スクリプト実装など、ゲームの「面白さの核」を作る業務全般を担当していただきます。
+              </dd>
+              <dt>応募資格（必須）</dt>
+              <dd>
+                <ul class="bullet-list">
+                  <li>ゲーム企画書、または仕様書の作成経験（個人制作・学校課題可）</li>
+                  <li>自身の言葉で「なぜそのゲームが面白いのか」を論理的に言語化できる力</li>
+                </ul>
+              </dd>
+              <dt>歓迎スキル</dt>
+              <dd>
+                <ul class="bullet-list">
+                  <li>Unity等を使った簡易的なプロトタイプ作成やデータ入力経験</li>
+                  <li>2Dアクションゲーム、またはRPGのやり込み経験・分析経験</li>
+                </ul>
+              </dd>
+            </dl>
+          </div>
+
+          <!-- 先輩社員インタビュー -->
+          <h2 class="subsection-title mt-xl">STAFF INTERVIEW / 先輩社員インタビュー</h2>
+          <div class="cards-grid-2">
+            <article class="interview-card">
+              <p class="interview-role">2024年新卒入社／2Dデザイナー：佐藤 健太</p>
+              <h3>「1ピクセルのこだわりを、チーム全員が面白がってくれる環境です。」</h3>
+              <p>
+                学生時代からドット絵を描くのが好きで、ピクセルアートに本気で取り組んでいるこの会社に惹かれて入社しました。入社1年目から自社タイトルの敵キャラクターや背景アニメーションを任され、自分が打ったドット絵がプログラムと組み合わさって画面の中で動き出したときは鳥肌が立ちました。
+              </p>
+              <p>
+                この会社の魅力は、職種に関係なくアイデアを出せる風通しの良さです。プログラマーから「この攻撃モーション、もう2フレーム増やすとさらに気持ちよくなりそう！」と提案をもらうこともあり、全員でひとつの作品を作り上げている実感があります。
+              </p>
+            </article>
+
+            <article class="interview-card">
+              <p class="interview-role">2023年中途入社／リードプログラマー：鈴木 陽菜</p>
+              <h3>「『まずは作ってみよう』のスピード感が、クリエイターを成長させます。」</h3>
+              <p>
+                以前は別の開発会社でソーシャルゲームの運用を担当していましたが、「買い切りのコンシューマーゲームをゼロから作りたい」という想いで転職しました。ピクセル・フォージでは、企画書を読むだけでなく「とりあえず動くプロトタイプを作って触ってみよう」という文化が根付いています。
+              </p>
+              <p>失敗を責める人は誰もいません。むしろ「どうすればもっと面白くなるか」をポジティブに議論できるメンバーばかりなので、技術的にもクリエイティブ面でも日々新しい発見があります。</p>
+            </article>
+          </div>
+
+          <!-- 労働条件・福利厚生 -->
+          <h2 class="subsection-title mt-xl">BENEFITS &amp; CONDITIONS / 労働条件・福利厚生（共通）</h2>
+          <div class="table-wrap">
+            <table class="info-table">
+              <tbody>
+                <tr>
+                  <th>雇用形態</th>
+                  <td>正社員（試用期間3ヶ月／期間中の待遇変更なし）</td>
+                </tr>
+                <tr>
+                  <th>勤務地</th>
+                  <td>本社オフィス（東京都千代田区外神田 4-14-1 秋葉原UDXビル 12F）<br>※プロジェクト状況により週2日までのリモートワーク併用可</td>
+                </tr>
+                <tr>
+                  <th>勤務時間</th>
+                  <td>フレックスタイム制（コアタイム 11:00〜16:00／標準労働時間 1日8時間）</td>
+                </tr>
+                <tr>
+                  <th>給与</th>
+                  <td>
+                    ・新卒（専門・大卒）：月給 250,000円〜（固定残業代20時間分 33,500円を含む／超過分は別途支給）<br>
+                    ・中途：月給 280,000円〜500,000円（経験・スキル・ポートフォリオを考慮の上決定）<br>
+                    ※昇給年1回（4月）、賞与年2回（7月・12月／業績連動）
+                  </td>
+                </tr>
+                <tr>
+                  <th>休日・休暇</th>
+                  <td>完全週休2日制（土・日）、祝日、年末年始休暇、夏季休暇、有給休暇、慶弔休暇、リフレッシュ休暇（勤続3年ごとに5日間）</td>
+                </tr>
+                <tr>
+                  <th>福利厚生・社内制度</th>
+                  <td>
+                    <ul class="bullet-list">
+                      <li>各種社会保険完備・交通費全額支給</li>
+                      <li>ゲーム購入補助制度（月5,000円まで、資料としてのゲームソフト・書籍購入費を会社が負担）</li>
+                      <li>開発マシン・デバイス支給（希望のスペックのPC、ペンタブレット、モニター等を選択可能）</li>
+                      <li>フリードリンク・スナック完備</li>
+                      <li>社内ゲーム大会（月1回、業務後に任意参加で新作や名作をプレイする交流イベント）</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- 選考フロー・エントリー案内 -->
+          <h2 class="subsection-title mt-xl">SELECTION FLOW / 選考フロー</h2>
+          <ol class="flow-steps">
+            <li><span class="step-num">STEP 01</span><strong>エントリー・書類選考</strong><small>履歴書・ポートフォリオ提出</small></li>
+            <li><span class="step-num">STEP 02</span><strong>一次面接</strong><small>現場リーダー・人事担当者／オンライン実施可</small></li>
+            <li><span class="step-num">STEP 03</span><strong>課題選考</strong><small>職種により実技課題または企画書提出あり</small></li>
+            <li><span class="step-num">STEP 04</span><strong>最終面接</strong><small>代表取締役・役員</small></li>
+            <li><span class="step-num">STEP 05</span><strong>内定</strong><small>ご入社手続き</small></li>
+          </ol>
+
+          <div class="entry-cta-box mt-xl">
+            <p class="entry-msg">
+              まずはポートフォリオ（作品集）をお送りください。完成品だけでなく、制作途中のデータや「工夫したポイント」「苦労した点」をまとめた資料も大歓迎です。あなたの熱意が詰まった作品に出会えるのを楽しみにしています！
+            </p>
+            <button type="button" class="btn btn-primary btn-lg" id="recruitToContactBtn">ENTRY / 採用応募フォームへ →</button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 6. CONTACT PAGE ==================== -->
+    <section id="page-contact" class="page-view" aria-labelledby="contact-page-heading">
+      <div class="page-hero">
+        <div class="container">
+          <p class="page-hero-en">CONTACT</p>
+          <h1 id="contact-page-heading" class="page-hero-title">CONTACT（お問い合わせ）</h1>
+          <p class="page-hero-lead">
+            株式会社ピクセル・フォージへのお問い合わせは、下記フォームより受け付けております。<br>
+            ゲームに関するご感想、ビジネス・協業のご相談、取材のご依頼など、お気軽にお問い合わせください。<br>
+            内容を確認のうえ、担当者より通常3営業日以内にご返信いたします。
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container contact-container">
+          <!-- お問い合わせ前のご確認事項 -->
+          <aside class="notice-box" aria-label="お問い合わせ前のご確認事項">
+            <h2>お問い合わせ前のご確認事項</h2>
+            <ul>
+              <li><strong>ゲームの攻略・仕様に関する個別のご質問：</strong>大変恐れ入りますが、ゲームの攻略方法や未公開情報に関する個別のお問い合わせにはお答えいたしかねます。</li>
+              <li><strong>ゲーム企画・アイデアの持ち込み：</strong>トラブル防止のため、一般の方からのゲーム企画・シナリオ・イラスト等のアイデアのご提案はお受けしておりません。</li>
+              <li><strong>採用へのご応募：</strong>正式なエントリーをご希望の方は、<a href="#recruit"
+                  data-page="recruit">採用情報（RECRUIT）ページ</a>よりご応募ください。</li>
+            </ul>
+          </aside>
+
+          <!-- STEP 1: 入力フォーム -->
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="inquiryType" class="form-label">① お問い合わせ種別 <span class="req">必須</span></label>
+              <select id="inquiryType" name="inquiryType" class="form-control" required>
+                <option value="">選択してください</option>
+                <option value="ゲームタイトルに関するご意見・ご感想・不具合報告">ゲームタイトルに関するご意見・ご感想・不具合報告</option>
+                <option value="法人のお客様（開発協業・パブリッシング・ライセンス等のご相談）">法人のお客様（開発協業・パブリッシング・ライセンス等のご相談）</option>
+                <option value="メディア・プレス関係者様（取材・素材提供のご依頼）">メディア・プレス関係者様（取材・素材提供のご依頼）</option>
+                <option value="採用・カジュアル面談に関するご質問">採用・カジュアル面談に関するご質問</option>
+                <option value="その他のお問い合わせ">その他のお問い合わせ</option>
+              </select>
+              <p class="error-msg" id="err-inquiryType"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="targetTitle" class="form-label">② 対象タイトル <span class="opt">任意</span></label>
+              <p class="form-note">※ゲームに関するお問い合わせの場合にご選択ください</p>
+              <select id="targetTitle" name="targetTitle" class="form-control">
+                <option value="選択なし／全体に関するお問い合わせ">選択なし／全体に関するお問い合わせ</option>
+                <option value="クロノ・ブレイカー">クロノ・ブレイカー</option>
+                <option value="星屑のアルケミスト 〜忘れられた工房〜">星屑のアルケミスト 〜忘れられた工房〜</option>
+                <option value="CODE: NEON BLADE（コード：ネオンブレード）">CODE: NEON BLADE（コード：ネオンブレード）</option>
+                <option value="ブレイブ・フロンティア・クロニクル">ブレイブ・フロンティア・クロニクル</option>
+                <option value="魔導書と秘密の図書館">魔導書と秘密の図書館</option>
+                <option value="その他・未発表タイトル">その他・未発表タイトル</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="userName" class="form-label">③ お名前 <span class="req">必須</span></label>
+              <input type="text" id="userName" name="userName" class="form-control" placeholder="例）鍛冶屋 創" required>
+              <p class="form-note">※ニックネームやハンドルネームでも構いません（法人の場合はご担当者様名をご入力ください）。</p>
+              <p class="error-msg" id="err-userName"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="userKana" class="form-label">④ フリガナ <span class="opt">任意</span></label>
+              <input type="text" id="userKana" name="userKana" class="form-control" placeholder="例）カジヤ ハジメ">
+            </div>
+
+            <div class="form-group">
+              <label for="companyName" class="form-label">⑤ 貴社名・媒体名 <span class="opt">任意</span></label>
+              <input type="text" id="companyName" name="companyName" class="form-control" placeholder="例）株式会社〇〇／〇〇編集部">
+              <p class="form-note">※法人・メディア関係者様はご入力ください。</p>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail" class="form-label">⑥ メールアドレス <span class="req">必須</span></label>
+              <input type="email" id="userEmail" name="userEmail" class="form-control" placeholder="例）info@example.com"
+                required>
+              <p class="form-note">※ドメイン指定受信を設定されている場合は「@pixelforge.example.jp」からのメールを受信できるよう設定をお願いいたします。</p>
+              <p class="error-msg" id="err-userEmail"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiryBody" class="form-label">⑦ お問い合わせ内容 <span class="req">必須</span></label>
+              <textarea id="inquiryBody" name="inquiryBody" rows="6" class="form-control"
+                placeholder="お問い合わせ内容をご記入ください。&#10;※不具合のご報告の際は、ご利用のプラットフォーム（PC / Switch / PS5 / iOS / Android等）や発生状況をあわせてご記載いただけますと幸いです。"
+                required></textarea>
+              <p class="error-msg" id="err-inquiryBody"></p>
+            </div>
+
+            <div class="form-group privacy-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="privacyAgree" name="privacyAgree" required>
+                <span>プライバシーポリシーに同意する <span class="req">必須</span></span>
+              </label>
+              <p class="form-note">ご入力いただいた個人情報は、お問い合わせへの回答および対応上必要な手続きにのみ利用し、法令に基づく場合を除き第三者へ提供いたしません。</p>
+              <p class="error-msg" id="err-privacyAgree"></p>
+            </div>
+
+            <div class="form-submit-area">
+              <button type="submit" class="btn btn-primary btn-lg">入力内容を確認する →</button>
+            </div>
+          </form>
+
+          <!-- STEP 2: 入力内容確認画面 -->
+          <div id="contactConfirm" class="contact-confirm hidden" aria-live="polite">
+            <h2 class="confirm-title">入力内容のご確認</h2>
+            <p class="confirm-lead">以下の内容でよろしければ「この内容で送信する」ボタンを押してください。</p>
+            <table class="info-table confirm-table">
+              <tbody>
+                <tr>
+                  <th>お問い合わせ種別</th>
+                  <td id="conf-inquiryType"></td>
+                </tr>
+                <tr>
+                  <th>対象タイトル</th>
+                  <td id="conf-targetTitle"></td>
+                </tr>
+                <tr>
+                  <th>お名前</th>
+                  <td id="conf-userName"></td>
+                </tr>
+                <tr>
+                  <th>フリガナ</th>
+                  <td id="conf-userKana"></td>
+                </tr>
+                <tr>
+                  <th>貴社名・媒体名</th>
+                  <td id="conf-companyName"></td>
+                </tr>
+                <tr>
+                  <th>メールアドレス</th>
+                  <td id="conf-userEmail"></td>
+                </tr>
+                <tr>
+                  <th>お問い合わせ内容</th>
+                  <td id="conf-inquiryBody" class="pre-wrap"></td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="confirm-actions">
+              <button type="button" class="btn btn-outline" id="backToEditBtn">修正する</button>
+              <button type="button" class="btn btn-primary btn-lg" id="finalSubmitBtn">この内容で送信する</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: サンクス画面 -->
+          <div id="contactThanks" class="contact-thanks hidden" aria-live="polite">
+            <div class="thanks-icon">✓</div>
+            <h2>お問い合わせを受け付けました</h2>
+            <p>
+              株式会社ピクセル・フォージへお問い合わせいただき、誠にありがとうございます。<br>
+              ご入力いただいたメールアドレス宛に、自動返信の確認メールをお送りいたしました。<br>
+              内容を確認のうえ、担当者より順次ご連絡いたしますので、今しばらくお待ちください。<br>
+              なお、数日経過しても返信がない場合は、メールアドレスの誤入力や迷惑メールフォルダへの振り分けの可能性がございます。お手数ですが再度お問い合わせください。
+            </p>
+
+            <!-- 自動返信メールプレビュー -->
+            <details class="auto-reply-details">
+              <summary>送信された自動返信メールの控えを確認する</summary>
+              <pre class="auto-reply-pre" id="autoReplyPreview"></pre>
+            </details>
+
+            <div class="thanks-actions">
+              <a href="#top" class="btn btn-primary" data-page="top" id="thanksToTopBtn">トップページへ戻る</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- ゲーム詳細モーダル -->
+  <div class="modal-backdrop hidden" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalGameTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeGameModal" aria-label="閉じる">&times;</button>
+      <div id="modalGameContent"></div>
+    </div>
+  </div>
+
+  <!-- 全ページ共通フッター -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo" data-page="top">
+          <img src="img/pxcelForgeLogo.jpg" alt="PIXEL FORGE Inc." class="brand-logo-img">
+          <div class="brand-text">
+            <span class="brand-en">PIXEL FORGE Inc.</span>
+            <span class="brand-ja">株式会社ピクセル・フォージ</span>
+          </div>
+        </a>
+        <address class="footer-address">
+          〒101-0021 東京都千代田区外神田 4-14-1 秋葉原UDXビル 12F<br>
+          <span class="footer-sub-addr">（登記・郵便物受付：〒101-0021 東京都千代田区外神田 X-X-X ピクセルビル 4F）</span>
+        </address>
+        <address class="footer-address">
+          OFFICIAL SNS: "X / @PixelForge_JP" "YouTube / @PixelForge_JP" "Instagram / @PixelForge_JP"<br>
+        </address>
+      </div>
+
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <ul>
+          <li><a href="#top" data-page="top">TOP</a></li>
+          <li><a href="#company" data-page="company">COMPANY</a></li>
+          <li><a href="#games" data-page="games">GAMES</a></li>
+          <li><a href="#news" data-page="news">NEWS</a></li>
+          <li><a href="#recruit" data-page="recruit">RECRUIT</a></li>
+          <li><a href="#contact" data-page="contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">&copy; 2026 Pixel Forge Inc. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const pages = ['top', 'company', 'games', 'news', 'recruit', 'contact'];
+      const navLinks = document.querySelectorAll('[data-page]');
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const mobileNav = document.getElementById('mobileNav');
+
+      function switchPage(pageId, scrollTop = true) {
+        if (!pages.includes(pageId)) pageId = 'top';
+        pages.forEach(p => {
+          const sec = document.getElementById('page-' + p);
+          if (sec) sec.classList.toggle('active', p === pageId);
+        });
+        document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(link => {
+          link.classList.toggle('active', link.getAttribute('data-page') === pageId);
+        });
+        if (history.replaceState) {
+          history.replaceState(null, '', '#' + pageId);
+        }
+        // Close mobile menu
+        mobileNav.classList.remove('open');
+        mobileNav.setAttribute('aria-hidden', 'true');
+        hamburgerBtn.setAttribute('aria-expanded', 'false');
+        if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      navLinks.forEach(el => {
+        el.addEventListener('click', (e) => {
+          const target = el.getAttribute('data-page');
+          if (target) {
+            e.preventDefault();
+            switchPage(target, true);
+          }
+        });
+      });
+
+      // Hash initialization
+      const initialHash = window.location.hash.replace('#', '');
+      if (pages.includes(initialHash)) {
+        switchPage(initialHash, false);
+      }
+
+      // Hamburger menu
+      hamburgerBtn.addEventListener('click', () => {
+        const isOpen = mobileNav.classList.toggle('open');
+        mobileNav.setAttribute('aria-hidden', String(!isOpen));
+        hamburgerBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      // Games filter
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const gameCards = document.querySelectorAll('.game-detail-card');
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.getAttribute('data-filter');
+          gameCards.forEach(card => {
+            const cat = card.getAttribute('data-category');
+            card.style.display = (filter === 'all' || cat === filter) ? 'grid' : 'none';
+          });
+        });
+      });
+
+      // Game modal data & handlers
+      const gameData = {
+        chrono: {
+          title: 'クロノ・ブレイカー（CHRONO BREAKER）',
+          badge: '自社オリジナル（代表作）',
+          img: 'img/chronoBreakerTitle.jpg',
+          subImg: 'img/ChronoBreakerSC.jpg',
+          copy: '時を砕き、運命を書き換えろ。ハイスピード時間操作2Dアクション。',
+          desc: '時間が停止した廃墟都市を舞台に、記憶を失った少女「アリア」が時を操る大剣を振るって戦う横スクロールアクションゲーム。敵の攻撃をスローモーションで見切る「クロノ・パリィ」や、数秒前の自分の動きを分身として再現する独自のバトルシステムが国内外で高い評価を獲得。全世界累計販売本数15万本突破。',
+          specs: '対応機種：Steam / Nintendo Switch / PlayStation 5 ｜ 発売日：2021年11月18日 ｜ 価格：2,480円（税込）｜ CERO B'
+        },
+        alchemist: {
+          title: '星屑のアルケミスト 〜忘れられた工房〜',
+          badge: '自社オリジナル（最新作・受賞作）',
+          img: 'img/hoshikuzuArchemiTitle.jpg',
+          subImg: 'img/hoshikuzuArchemistSC.jpg',
+          copy: '素材を集め、調合し、小さな町に灯りをともす。',
+          desc: '辺境の港町に佇む古い錬金術工房を受け継いだ見習い錬金術師となり、アイテムの調合や依頼の達成を通じて町を復興させていくRPG。朝・昼・夕・夜で刻々と変化する美しいライティングと、キャラクターたちの細やかなドット絵アニメーションが特徴。「インディーゲームアワード 2026」ベストアート賞受賞作品。',
+          specs: '対応機種：Steam / Nintendo Switch ｜ 発売日：2025年9月25日 ｜ 価格：3,200円（税込）｜ CERO A'
+        },
+        neon: {
+          title: 'CODE: NEON BLADE（コード：ネオンブレード）',
+          badge: '自社オリジナル（開発中・新作）',
+          img: 'img/codeNeonTitle.jpg',
+          subImg: 'img/codeNeonSC.jpg',
+          copy: '電脳都市の闇を斬り裂く、サイバーパンク・ローグライト。',
+          desc: '巨大企業が支配する2099年のネオ・トーキョーを舞台に、義体化した賞金稼ぎが挑むハイテンポ・ローグライトアクション。プレイするたびに構造が変化する高層ビル群を駆け抜け、100種類以上のサイバーウェアを組み合わせて自分だけの戦闘スタイルを構築可能。現在、体験版をSteamにて配信中。',
+          specs: '対応機種：Steam / PlayStation 5 / Xbox Series X|S ｜ 発売日：2027年春 発売予定 ｜ 価格：未定'
+        }
+      };
+
+      const gameModal = document.getElementById('gameModal');
+      const modalContent = document.getElementById('modalGameContent');
+      document.querySelectorAll('.open-game-modal').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = gameData[btn.getAttribute('data-game-id')];
+          if (!item) return;
+          modalContent.innerHTML = `
+            <span class="game-badge badge-own">${item.badge}</span>
+            <h2 id="modalGameTitle" class="modal-title">${item.title}</h2>
+            <p class="modal-copy">${item.copy}</p>
+            <div class="modal-imgs">
+              <img src="${item.img}" alt="${item.title}">
+              ${item.subImg ? `<img src="${item.subImg}" alt="${item.title} プレイ画面">` : ''}
+            </div>
+            <p class="modal-desc">${item.desc}</p>
+            <p class="modal-specs">${item.specs}</p>
+          `;
+          gameModal.classList.remove('hidden');
+        });
+      });
+
+      document.getElementById('closeGameModal').addEventListener('click', () => {
+        gameModal.classList.add('hidden');
+      });
+      gameModal.addEventListener('click', (e) => {
+        if (e.target === gameModal) gameModal.classList.add('hidden');
+      });
+
+      // Recruit job tabs
+      const jobBtns = document.querySelectorAll('.job-tab-btn');
+      const jobPanels = document.querySelectorAll('.job-panel');
+      jobBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          jobBtns.forEach(b => b.classList.remove('active'));
+          jobPanels.forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          const panel = document.getElementById('job-' + btn.getAttribute('data-job'));
+          if (panel) panel.classList.add('active');
+        });
+      });
+
+      // Recruit -> Contact preselect
+      const recruitToContactBtn = document.getElementById('recruitToContactBtn');
+      if (recruitToContactBtn) {
+        recruitToContactBtn.addEventListener('click', () => {
+          switchPage('contact', true);
+          const sel = document.getElementById('inquiryType');
+          if (sel) sel.value = '採用・カジュアル面談に関するご質問';
+        });
+      }
+
+      // Contact form validation & multi-step flow
+      const contactForm = document.getElementById('contactForm');
+      const contactConfirm = document.getElementById('contactConfirm');
+      const contactThanks = document.getElementById('contactThanks');
+
+      function clearErrors() {
+        document.querySelectorAll('.error-msg').forEach(el => el.textContent = '');
+      }
+
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        clearErrors();
+        let valid = true;
+
+        const inquiryType = document.getElementById('inquiryType').value.trim();
+        const targetTitle = document.getElementById('targetTitle').value.trim();
+        const userName = document.getElementById('userName').value.trim();
+        const userKana = document.getElementById('userKana').value.trim();
+        const companyName = document.getElementById('companyName').value.trim();
+        const userEmail = document.getElementById('userEmail').value.trim();
+        const inquiryBody = document.getElementById('inquiryBody').value.trim();
+        const privacyAgree = document.getElementById('privacyAgree').checked;
+
+        if (!inquiryType) {
+          document.getElementById('err-inquiryType').textContent = 'お問い合わせ種別を選択してください。';
+          valid = false;
+        }
+        if (!userName) {
+          document.getElementById('err-userName').textContent = 'お名前を入力してください。';
+          valid = false;
+        }
+        if (!userEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(userEmail)) {
+          document.getElementById('err-userEmail').textContent = '正しい形式のメールアドレスを入力してください。';
+          valid = false;
+        }
+        if (!inquiryBody) {
+          document.getElementById('err-inquiryBody').textContent = 'お問い合わせ内容を入力してください。';
+          valid = false;
+        }
+        if (!privacyAgree) {
+          document.getElementById('err-privacyAgree').textContent = 'プライバシーポリシーへの同意が必要です。';
+          valid = false;
+        }
+
+        if (!valid) return;
+
+        document.getElementById('conf-inquiryType').textContent = inquiryType;
+        document.getElementById('conf-targetTitle').textContent = targetTitle;
+        document.getElementById('conf-userName').textContent = userName;
+        document.getElementById('conf-userKana').textContent = userKana || '（未入力）';
+        document.getElementById('conf-companyName').textContent = companyName || '（未入力）';
+        document.getElementById('conf-userEmail').textContent = userEmail;
+        document.getElementById('conf-inquiryBody').textContent = inquiryBody;
+
+        contactForm.classList.add('hidden');
+        contactConfirm.classList.remove('hidden');
+        window.scrollTo({ top: contactConfirm.offsetTop - 100, behavior: 'smooth' });
+      });
+
+      document.getElementById('backToEditBtn').addEventListener('click', () => {
+        contactConfirm.classList.add('hidden');
+        contactForm.classList.remove('hidden');
+      });
+
+      document.getElementById('finalSubmitBtn').addEventListener('click', () => {
+        const userName = document.getElementById('userName').value.trim();
+        const inquiryType = document.getElementById('inquiryType').value.trim();
+        const targetTitle = document.getElementById('targetTitle').value.trim();
+        const companyName = document.getElementById('companyName').value.trim() || '（未入力）';
+        const userEmail = document.getElementById('userEmail').value.trim();
+        const inquiryBody = document.getElementById('inquiryBody').value.trim();
+
+        const mailText = `件名：【株式会社ピクセル・フォージ】お問い合わせありがとうございます（自動返信）
+
+${userName} 様
+
+この度は、株式会社ピクセル・フォージへお問い合わせいただき、誠にありがとうございます。
+以下の内容でお問い合わせを受け付けいたしました。
+
+■ お問い合わせ種別：${inquiryType}
+■ 対象タイトル：${targetTitle}
+■ お名前：${userName}
+■ 貴社名・媒体名：${companyName}
+■ メールアドレス：${userEmail}
+■ お問い合わせ内容：
+${inquiryBody}
+
+内容を確認のうえ、担当者より通常3営業日以内にご返信いたします。
+※本メールは送信専用アドレスより自動送信されております。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+株式会社ピクセル・フォージ（Pixel Forge Inc.）
+〒101-0021 東京都千代田区外神田 X-X-X ピクセルビル 4F
+Web：https://pixelforge.example.jp
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━`;
+
+        document.getElementById('autoReplyPreview').textContent = mailText;
+        contactConfirm.classList.add('hidden');
+        contactThanks.classList.remove('hidden');
+        contactForm.reset();
+        window.scrollTo({ top: contactThanks.offsetTop - 100, behavior: 'smooth' });
+      });
+
+      document.getElementById('thanksToTopBtn').addEventListener('click', () => {
+        contactThanks.classList.add('hidden');
+        contactForm.classList.remove('hidden');
+      });
+
+      // Forge spark particle animation on Hero canvas
+      const canvas = document.getElementById('forgeSparkCanvas');
+      if (canvas && canvas.getContext) {
+        const ctx = canvas.getContext('2d');
+        let sparks = [];
+        function resizeCanvas() {
+          canvas.width = canvas.offsetWidth;
+          canvas.height = canvas.offsetHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        for (let i = 0; i < 36; i++) {
+          sparks.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            size: Math.random() > 0.5 ? 3 : 2,
+            vx: (Math.random() - 0.5) * 0.6,
+            vy: -0.4 - Math.random() * 0.9,
+            alpha: 0.3 + Math.random() * 0.7,
+            color: Math.random() > 0.25 ? '#ff6b1a' : '#00e5ff'
+          });
+        }
+
+        function animateSparks() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          sparks.forEach(s => {
+            s.x += s.vx;
+            s.y += s.vy;
+            if (s.y < -10) {
+              s.y = canvas.height + 10;
+              s.x = Math.random() * canvas.width;
+            }
+            ctx.fillStyle = s.color;
+            ctx.globalAlpha = s.alpha;
+            ctx.fillRect(Math.round(s.x), Math.round(s.y), s.size, s.size);
+          });
+          ctx.globalAlpha = 1;
+          requestAnimationFrame(animateSparks);
+        }
+        animateSparks();
+      }
+    })();
+  </script>
+</body>
+
+</html>
